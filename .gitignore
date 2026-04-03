@@ -45,8 +45,3 @@ local.properties
 .kotlin
 .vscode
 *.apk.idsig
-# Project exclude paths
-/.github/
-/app/
-/fastlane/
-/gradle/
